@@ -45,4 +45,6 @@ public class SpringMvcDemoApplication {
 
 		tomcat.getServer().await();
 	}
+
+	// Testing completed
 }

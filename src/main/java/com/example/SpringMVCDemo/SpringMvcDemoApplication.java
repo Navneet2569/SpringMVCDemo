@@ -47,4 +47,5 @@ public class SpringMvcDemoApplication {
 	}
 
 	// Testing completed
+	// Learned about JSP/HTML rendering with Spring MVC
 }
